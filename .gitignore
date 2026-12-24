@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.DS_Store
+# never commit footage or anything made from it
+*.ave
+*.avk
+*.zip
+*.exe
+*.mp4
+*.mkv
+*.mov
+*.wav
+*.png
+*.jpg
+*_converted/
+*.integrity.txt
+*.report.json
