@@ -77,3 +77,8 @@ python3 tests/test_ave2mp4.py
 
 The tests generate a synthetic `.ave` (grey tiles and a tone; needs an ffmpeg with libx265). Never commit
 real footage; `.gitignore` blocks the usual file types.
+
+
+## Acknowledgements
+
+Made especially for Mary, with <insert some heart emoji I've no idea how to type>
