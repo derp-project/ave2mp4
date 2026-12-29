@@ -69,6 +69,12 @@ The converted files are viewing copies. Keep the original.
 - Times are the recorder's clock in UTC. The local time zone is not decoded.
 - `full.mp4` is re-encoded. The video in `quick.mp4` and all of `streams.mkv` are not.
 
+## Inside an `.ave` file
+
+Curious how the format works, or have a file like this that nothing will open?
+[This walkthrough](https://github.com/scottvr/vizbin/blob/main/docs/CASE-STUDY-VIDEO.md) takes an `.ave` export apart step by
+step with [vizbin](https://github.com/scottvr/vizbin), and comes with a made-up export to practise on.
+
 ## Development
 
 ```sh
@@ -78,6 +84,10 @@ python3 tests/test_ave2mp4.py
 The tests generate a synthetic `.ave` (grey tiles and a tone; needs an ffmpeg with libx265). Never commit
 real footage; `.gitignore` blocks the usual file types.
 
+## License
+
+[MIT](LICENSE). ave2mp4 is an independent project. It is not affiliated with, endorsed by or supported by
+Avigilon, whose name is used here only to say which files it reads.
 
 ## Acknowledgements
 
