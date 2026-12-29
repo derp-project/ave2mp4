@@ -78,6 +78,10 @@ python3 tests/test_ave2mp4.py
 The tests generate a synthetic `.ave` (grey tiles and a tone; needs an ffmpeg with libx265). Never commit
 real footage; `.gitignore` blocks the usual file types.
 
+## License
+
+[MIT](LICENSE). ave2mp4 is an independent project. It is not affiliated with, endorsed by or supported by
+Avigilon, whose name is used here only to say which files it reads.
 
 ## Acknowledgements
 
